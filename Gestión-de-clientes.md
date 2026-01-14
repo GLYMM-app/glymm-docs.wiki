@@ -1,5 +1,3 @@
-## Gestión de clientes
-
 En esta sección puedes administrar tu base de clientes: **crear**, **editar** y **buscar** información de contacto.
 
 ### Crear cliente
